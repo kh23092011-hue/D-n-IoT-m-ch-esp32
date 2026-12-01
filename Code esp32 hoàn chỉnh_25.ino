@@ -9,7 +9,7 @@
 // ==========================================
 const char* WIFI_SSID     = "YOUR_WIFI_NAME";        
 const char* WIFI_PASSWORD = "YOUR_WIFI_PASSWORD";    
-const char* FIREBASE_URL  = "https://YOUR_PROJECT_ID-default-rtdb.firebaseio.com/sensorData.json";
+const char* FIREBASE_URL  = "https://dong-dat-esp32-default-rtdb.asia-southeast1.firebasedatabase.app/SensorData.json";
 
 // ==========================================
 // 2. KHAI BÁO SƠ ĐỒ CHÂN (PIN MAPPING)
