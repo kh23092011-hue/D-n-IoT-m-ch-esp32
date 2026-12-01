@@ -2,7 +2,7 @@
 // 1. CẤU HÌNH FIREBASE REALTIME DATABASE
 // ==========================================
 const firebaseConfig = {
-    databaseURL: "https://YOUR_PROJECT_ID-default-rtdb.firebaseio.com" // Thay tên project Firebase của bạn
+    databaseURL: "https://dong-dat-esp32-default-rtdb.asia-southeast1.firebasedatabase.app" // Thay tên project Firebase của bạn
 };
 
 firebase.initializeApp(firebaseConfig);
@@ -95,7 +95,7 @@ const quakeChart = new Chart(ctx, {
 // ==========================================
 // 4. LẮNG NGHE DỮ LIỆU TỪ FIREBASE REALTIME
 // ==========================================
-db.ref('/sensorData').on('value', (snapshot) => {
+db.ref('/SensorData').on('value', (snapshot) => {
     const data = snapshot.val();
     if (!data) return;
 
