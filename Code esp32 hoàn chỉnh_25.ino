@@ -73,7 +73,7 @@ void setup() {
   digitalWrite(LED_EARTHQUAKE_PIN, LOW);
   digitalWrite(LED_SMOKE_PIN, LOW);
   digitalWrite(LED_FIRE_PIN, LOW);
-  digitalWrite(BUZZER_PIN, HIGH); // Tắt còi kích LOW
+  digitalWrite(BUZZER_PIN, LOW); // Tắt còi kích LOW
 
   pinMode(MQ2_DO_PIN, INPUT);
   pinMode(IR_FLAME_PIN, INPUT);
@@ -148,9 +148,9 @@ void loop() {
 
   bool globalAlert = (isEarthquakeDetected || isSmokeDetected || isFireDetected);
   if (globalAlert) {
-    digitalWrite(BUZZER_PIN, LOW);   // KÊU BÁO ĐỘNG
+    digitalWrite(BUZZER_PIN, HIGH);   // KÊU BÁO ĐỘNG
   } else {
-    digitalWrite(BUZZER_PIN, HIGH);  // TẮT CÒI
+    digitalWrite(BUZZER_PIN, LOW);  // TẮT CÒI
   }
 
   // ----------------------------------------------------
