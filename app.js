@@ -9,9 +9,10 @@ firebase.initializeApp(firebaseConfig);
 const db = firebase.database();
 
 // ==========================================
-// 2. KHỞI TẠO MÔ HÌNH 3D TÒA NHÀ (THREE.JS)
+/* // 2. KHỞI TẠO MÔ HÌNH 3D TÒA NHÀ (THREE.JS)
 // ==========================================
 const container = document.getElementById('canvas-3d');
+if (container) { 
 const scene = new THREE.Scene();
 scene.background = new THREE.Color(0x050811);
 
@@ -53,6 +54,7 @@ function animate3D() {
     requestAnimationFrame(animate3D);
     renderer.render(scene, camera);
 }
+
 animate3D();
 
 // Tự động resize Canvas khi co giãn màn hình
@@ -62,8 +64,8 @@ window.addEventListener('resize', () => {
         camera.updateProjectionMatrix();
         renderer.setSize(container.clientWidth, container.clientHeight);
     }
-});
-
+}); 
+} // */
 // ==========================================
 // 3. KHỞI TẠO BIỂU ĐỒ REALTIME (CHART.JS)
 // ==========================================
