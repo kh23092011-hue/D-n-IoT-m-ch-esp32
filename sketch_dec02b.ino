@@ -7,9 +7,9 @@
 // ==========================================
 // 1. CẤU HÌNH WIFI & FIREBASE REST API
 // ==========================================
-const char* WIFI_SSID     = "H2SO4+Cu=?";        
-const char* WIFI_PASSWORD = "CuSO4+H2";    
-const char* FIREBASE_URL  = "https://dong-dat-esp32-default-rtdb.asia-southeast1.firebasedatabase.app/SensorData.json";
+const char* WIFI_SSID     = "H2SO4+Cu=?";  //ten wifi      
+const char* WIFI_PASSWORD = "CuSO4+H2"; //mat khau wifi    
+const char* FIREBASE_URL  = "https://dong-dat-esp32-default-rtdb.asia-southeast1.firebasedatabase.app/SensorData.json";// cam doi
 
 // ==========================================
 // 2. CẤU HÌNH CHÂN (PIN MAPPING)
@@ -33,18 +33,18 @@ const char* FIREBASE_URL  = "https://dong-dat-esp32-default-rtdb.asia-southeast1
 // ==========================================
 // 4. HẰNG SỐ NGUYỄN VÃN & BỘ LỌC NUMERIC
 // ==========================================
-#define DELTA_A_LIMIT          0.150 // Ngưỡng gia tốc động (g) báo động đất
+#define DELTA_A_LIMIT          0.080 // Ngưỡng gia tốc động (g) báo động đất
 #define MPU_FILTER_N           9     // Kích thước cửa sổ lọc Moving Average N=9 cho MPU6050
 #define MQ2_FILTER_N           10    // Kích thước cửa sổ lọc Moving Average N=10 cho MQ-2
 #define IR_DEBOUNCE_SAMPLES    5     // Số mẫu cửa sổ xác minh IR Flame
-#define MQ2_ALERT_OFFSET       300   // Khoảng chênh lệch ADC so với mốc nền để kích báo động khói
+#define MQ2_ALERT_OFFSET       250   // Khoảng chênh lệch ADC so với mốc nền để kích báo động khói
 
 // ==========================================
 // 5. BIẾN TOÀN CỤC & THUẬT TOÁN
 // ==========================================
 Adafruit_MPU6050 mpu;
 unsigned long lastSendTime = 0;
-const unsigned long SEND_INTERVAL = 300; // Gửi dữ liệu Firebase mỗi 300ms
+const unsigned long SEND_INTERVAL = 375; // Gửi dữ liệu Firebase mỗi 300ms
 
 // Bộ đệm lọc MPU6050 (N=9)
 float ax_buf[MPU_FILTER_N] = {0};
