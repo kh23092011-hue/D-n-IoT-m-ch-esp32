@@ -188,7 +188,7 @@ db.ref('/SensorData').on('value', (snapshot) => {
             statusText.innerText = "CẢNH BÁO NGUY HIỂM!";
             
             // Đổi màu tòa nhà 3D sang đỏ khi có báo động
-            building.material.forEach(m => m.color.setHex(0xef4444));
+            //building.material.forEach(m => m.color.setHex(0xef4444));
         } else {
             statusBadge.style.background = "rgba(16, 185, 129, 0.1)";
             statusBadge.style.borderColor = "rgba(16, 185, 129, 0.3)";
@@ -196,7 +196,7 @@ db.ref('/SensorData').on('value', (snapshot) => {
             statusText.innerText = "HỆ THỐNG AN TOÀN";
             
             // Trả lại màu xanh mảng 3D
-            building.material.forEach(m => m.color.setHex(0x2563eb));
+            //building.material.forEach(m => m.color.setHex(0x2563eb));
         }
     }
 });
