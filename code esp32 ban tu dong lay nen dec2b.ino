@@ -33,11 +33,11 @@ const char* FIREBASE_URL  = "https://dong-dat-esp32-default-rtdb.asia-southeast1
 // ==========================================
 // 4. HẰNG SỐ NGUYỄN VÃN & BỘ LỌC NUMERIC
 // ==========================================
-#define DELTA_A_LIMIT          0.080 // Ngưỡng gia tốc động (g) báo động đất
+#define DELTA_A_LIMIT          0.045 // Ngưỡng gia tốc động (g) báo động đất
 #define MPU_FILTER_N           9     // Kích thước cửa sổ lọc Moving Average N=9 cho MPU6050
 #define MQ2_FILTER_N           10    // Kích thước cửa sổ lọc Moving Average N=10 cho MQ-2
 #define IR_DEBOUNCE_SAMPLES    5     // Số mẫu cửa sổ xác minh IR Flame
-#define MQ2_ALERT_OFFSET       250   // Khoảng chênh lệch ADC so với mốc nền để kích báo động khói
+#define MQ2_ALERT_OFFSET       150   // Khoảng chênh lệch ADC so với mốc nền để kích báo động khói
 
 // ==========================================
 // 5. BIẾN TOÀN CỤC & THUẬT TOÁN
