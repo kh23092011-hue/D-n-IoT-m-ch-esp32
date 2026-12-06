@@ -113,8 +113,8 @@ db.ref('/SensorData').on('value', (snapshot) => {
         document.getElementById('val-tiltY').innerText = `${tiltY.toFixed(1)}°`;
 
         // Xoay mô hình 3D theo độ nghiêng thực tế
-        building.rotation.z = -tiltX * (Math.PI / 180);
-        building.rotation.x = tiltY * (Math.PI / 180);
+        //building.rotation.z = -tiltX * (Math.PI / 180);
+        //building.rotation.x = tiltY * (Math.PI / 180);
 
         // Cập nhật Badge
         const badgeQuake = document.getElementById('badge-quake');
