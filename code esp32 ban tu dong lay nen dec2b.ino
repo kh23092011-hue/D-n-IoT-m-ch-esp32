@@ -44,7 +44,7 @@ const char* FIREBASE_URL  = "https://dong-dat-esp32-default-rtdb.asia-southeast1
 // ==========================================
 Adafruit_MPU6050 mpu;
 unsigned long lastSendTime = 0;
-const unsigned long SEND_INTERVAL = 375; // Gửi dữ liệu Firebase mỗi 300ms
+const unsigned long SEND_INTERVAL = 375; // Gửi dữ liệu Firebase mỗi 375ams
 
 // Bộ đệm lọc MPU6050 (N=9)
 float ax_buf[MPU_FILTER_N] = {0};
