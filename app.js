@@ -134,7 +134,7 @@ db.ref('/SensorData').on('value', (snapshot) => {
             quakeChart.data.labels.shift();
             quakeChart.data.datasets[0].data.shift();
         }
-        quakeChart.update();
+        quakeChart.update('none');
     }
 
     // --- B. KHÓI / GAS MQ-2 ---
