@@ -9,7 +9,7 @@ firebase.initializeApp(firebaseConfig);
 const db = firebase.database();
 
 // ==========================================
-/* // 2. KHỞI TẠO MÔ HÌNH 3D TÒA NHÀ (THREE.JS)
+ // 2. KHỞI TẠO MÔ HÌNH 3D TÒA NHÀ (THREE.JS)
 // ==========================================
 const container = document.getElementById('canvas-3d');
 if (container) { 
@@ -65,7 +65,7 @@ window.addEventListener('resize', () => {
         renderer.setSize(container.clientWidth, container.clientHeight);
     }
 }); 
-} // */
+} // 
 // ==========================================
 // 3. KHỞI TẠO BIỂU ĐỒ REALTIME (CHART.JS)
 // ==========================================
